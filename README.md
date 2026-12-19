@@ -14,7 +14,7 @@ I lead engineering on AuctionWire, a live-auction platform, at Intelligaia. Befo
 
 ### What I work with
 
-| | |
+| Area | Tools |
 |---|---|
 | **Languages** | Java, Python, TypeScript, C++ |
 | **Backend** | Spring Boot, Django, Node.js, GraphQL |
