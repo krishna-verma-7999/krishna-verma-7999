@@ -9,8 +9,8 @@ I lead engineering on AuctionWire, a live-auction platform, at Intelligaia. Befo
 
 ### What I'm building
 
-- **Cortex:** an AI assistant that sends each question to the right agent, then shows its sources. Built with LangGraph, RAG and MCP. [How it works](https://krishna-7999.vercel.app/projects/cortex)
-- **DevPilot (in progress):** connect a GitHub repository and ask questions about the code. Built with Java and Spring Boot.
+- **Cortex:** an AI assistant that sends each question to the right agent, then shows its sources. Built with LangGraph, RAG and MCP. [How it works](https://krishna-7999.vercel.app/projects/cortex) · [Code](https://github.com/krishna-verma-7999/cortex)
+- **[DevPilot](https://github.com/krishna-verma-7999/devpilot):** chat with your GitHub code, with answers that link to the exact files and lines. Built with Java, Spring Boot and Spring AI.
 
 ### What I work with
 
